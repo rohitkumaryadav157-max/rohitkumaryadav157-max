@@ -1,45 +1,130 @@
 
-<h1 align="center">Hi 👋, I'm Rohit Kumar</h1>
+<div align="center">
 
-<h3 align="center">Full Stack Developer | India 🇮🇳</h3>
+#  Hi, I'm Rohit Kumar
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rohitkumaryadav157-max&label=Profile%20Views&color=blue&style=flat" />
-</p>
+### Full Stack Developer | React.js | Node.js | MySQL
 
-- 👨‍💻 I'm a Computer Science Engineering graduate.
-- 🌱 Currently improving my Full Stack Development skills.
-- 💻 Interested in MERN Stack and Java Development.
-- 🚀 Working on real-world projects like SchoolCare ERP.
-- 🎯 Passionate about coding and problem solving.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;React.js+%7C+Node.js+%7C+Express.js;Building+Real+World+Projects;Always+Learning+New+Technologies" />
 
-### 🛠️ Technical Skills
+<img src="https://komarev.com/ghpvc/?username=rohitkumaryadav157-max&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
 
+</div>
+
+---
+
+##  About Me
+
+-  B.Tech Graduate in Computer Science Engineering.
+-  Passionate Full Stack Developer.
+-  Currently improving my skills in React.js and Node.js.
+-  Working on **SchoolCare ERP** – School Management System.
+-  Developed **Health Nexus** – Healthcare Web Application.
+-  Interested in Problem Solving and Software Development.
+-  Goal: Build scalable and user-friendly web applications.
+
+---
+
+##  Tech Stack
+
+### Frontend Development
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,react,nodejs,express,mysql,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind" />
 </p>
 
-### 🚀 My Projects
-
-- **SchoolCare ERP** – School Management System
-- **Health Nexus** – Healthcare Web Application
-
-### 📊 GitHub Statistics
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=rohitkumaryadav157-max&show_icons=true&theme=tokyonight" />
+### Backend Development
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitkumaryadav157-max&layout=compact&theme=tokyonight" />
+### Database & Tools
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
 </p>
 
-### 🤝 Connect With Me
+---
 
-- GitHub: https://github.com/rohitkumaryadav157-max
-- LinkedIn: www.linkedin.com/in/rohit-kumar-674614212
-- Email: rohitkumaryadav157@gmail.com
+##  Featured Projects
 
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+<table>
+<tr>
+<td width="50%">
+
+###  SchoolCare ERP
+
+A School Management System designed to manage school operations, student records and fee management.
+
+**Tech:** React, Node.js, Express.js, MySQL
+
+<a href="https://github.com/rohitkumaryadav157-max/SCHOOLCARE-ERP">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" />
+</a>
+
+</td>
+<td width="50%">
+
+###  Health Nexus
+
+A healthcare web application developed as a full-stack project.
+
+**Tech:** MERN Stack
+
+</td>
+</tr>
+</table>
+
+---
+
+##  GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rohitkumaryadav157-max&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitkumaryadav157-max&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=rohitkumaryadav157-max&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rohitkumaryadav157-max&theme=tokyo-night&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+##  Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/rohit-kumar-796157229/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:rohitkumaryadav157@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/rohitkumaryadav157-max">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### Thanks for visiting my profile!
+
+
+
+</div>
