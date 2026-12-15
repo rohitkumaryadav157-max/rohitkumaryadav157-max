@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Rohit Kumar
+# Hi, I'm Rohit Kumar
 
 ### Full Stack Developer | React.js | Node.js | MySQL
 
@@ -22,19 +22,19 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 🎓 B.Tech Graduate in Computer Science Engineering.
-- 💻 Passionate Full Stack Developer.
-- 🌱 Improving my skills in React.js, Node.js and MySQL.
-- 🔭 Building real-world web applications.
-- 🏫 Working on SchoolCare ERP – Multi-School Management System.
-- 🧠 Interested in problem solving and software development.
-- 🎯 Goal: Build scalable and user-friendly applications.
+-  B.Tech Graduate in Computer Science Engineering.
+-  Passionate Full Stack Developer.
+- Improving my skills in React.js, Node.js and MySQL.
+-  Building real-world web applications.
+-  Working on SchoolCare ERP – Multi-School Management System.
+-  Interested in problem solving and software development.
+-  Goal: Build scalable and user-friendly applications.
 
 ---
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 ### Frontend Development
 <p>
@@ -53,11 +53,11 @@
 
 ---
 
-# 🌟 My Projects Portfolio
+#  My Projects Portfolio
 
 Here are my development projects and practical implementations.
 
-## 🏫 1. SchoolCare ERP
+##  1. SchoolCare ERP
 
 **Multi-School ERP Management System**
 
@@ -81,7 +81,7 @@ A comprehensive school management platform built to manage multiple schools, stu
 
 ---
 
-## 🏥 2. Smart-Care-Hub-app
+##  2. Smart-Care-Hub-app
 
 **Healthcare Management Application**
 
@@ -101,7 +101,7 @@ An intelligent healthcare hub for managing appointments, health records, lab tes
 
 ---
 
-## 📋 3. Task-Management-Software
+##  3. Task-Management-Software
 
 **Task Management Application**
 
@@ -115,7 +115,7 @@ A project focused on organizing tasks and improving productivity through task ma
 
 ---
 
-## 🌐 4. MERN Social App
+##  4. MERN Social App
 
 **Full Stack Social Media Application**
 
@@ -136,7 +136,7 @@ A social media web application built using the MERN stack.
 
 ---
 
-## 💼 5. CRM
+##  5. CRM
 
 **Customer Relationship Management**
 
@@ -150,7 +150,7 @@ A CRM project focused on customer relationship and business management.
 
 ---
 
-## 🏗️ 6. Build-Hatke
+##  6. Build-Hatke
 
 **Role-Based Web Application**
 
@@ -164,7 +164,7 @@ A role-based web application designed to simplify application workflows and user
 
 ---
 
-## 🏥 7. Health Nexus
+##  7. Health Nexus
 
 **Healthcare Web Application**
 
@@ -174,7 +174,7 @@ A healthcare application developed as a full-stack project during my development
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <div align="center">
 
@@ -190,7 +190,7 @@ A healthcare application developed as a full-stack project during my development
 
 ---
 
-## 📈 Contribution Activity
+##  Contribution Activity
 
 <div align="center">
 
@@ -200,7 +200,7 @@ A healthcare application developed as a full-stack project during my development
 
 ---
 
-## 🤝 Connect With Me
+##  Connect With Me
 
 <div align="center">
 
@@ -226,8 +226,8 @@ A healthcare application developed as a full-stack project during my development
 
 <div align="center">
 
-### ⭐ Thanks for visiting my GitHub profile!
+###  Thanks for visiting my GitHub profile!
 
-**Keep Learning | Keep Building | Keep Growing 🚀**
+
 
 </div>
