@@ -1,7 +1,7 @@
 
 <div align="center">
 
-#  Hi, I'm Rohit Kumar
+# 👋 Hi, I'm Rohit Kumar
 
 ### Full Stack Developer | React.js | Node.js | MySQL
 
@@ -9,23 +9,32 @@
 
 <img src="https://komarev.com/ghpvc/?username=rohitkumaryadav157-max&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
 
+<br/>
+
+<a href="https://github.com/rohitkumaryadav157-max">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/rohit-kumar-796157229/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
 </div>
 
 ---
 
-##  About Me
+## 🚀 About Me
 
--  B.Tech Graduate in Computer Science Engineering.
--  Passionate Full Stack Developer.
--  Currently improving my skills in React.js and Node.js.
--  Working on **SchoolCare ERP** – School Management System.
--  Developed **Health Nexus** – Healthcare Web Application.
--  Interested in Problem Solving and Software Development.
--  Goal: Build scalable and user-friendly web applications.
+- 🎓 B.Tech Graduate in Computer Science Engineering.
+- 💻 Passionate Full Stack Developer.
+- 🌱 Improving my skills in React.js, Node.js and MySQL.
+- 🔭 Building real-world web applications.
+- 🏫 Working on SchoolCare ERP – Multi-School Management System.
+- 🧠 Interested in problem solving and software development.
+- 🎯 Goal: Build scalable and user-friendly applications.
 
 ---
 
-##  Tech Stack
+## 🛠️ Technical Skills
 
 ### Frontend Development
 <p>
@@ -39,43 +48,133 @@
 
 ### Database & Tools
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode" />
 </p>
 
 ---
 
-##  Featured Projects
+# 🌟 My Projects Portfolio
 
-<table>
-<tr>
-<td width="50%">
+Here are my development projects and practical implementations.
 
-###  SchoolCare ERP
+## 🏫 1. SchoolCare ERP
 
-A School Management System designed to manage school operations, student records and fee management.
+**Multi-School ERP Management System**
 
-**Tech:** React, Node.js, Express.js, MySQL
+A comprehensive school management platform built to manage multiple schools, students, teachers, fee collection and administrative operations.
+
+**Key Features:**
+- Super Admin and School Admin dashboards
+- Role-based access control
+- Subscription-based module management
+- Student and staff management
+- Fee Management and Fee Counter
+- Visitor and Enquiry Management
+
+**Technology:** React.js, Node.js, Express.js, MySQL
 
 <a href="https://github.com/rohitkumaryadav157-max/SCHOOLCARE-ERP">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github" />
 </a>
 
-</td>
-<td width="50%">
-
-###  Health Nexus
-
-A healthcare web application developed as a full-stack project.
-
-**Tech:** MERN Stack
-
-</td>
-</tr>
-</table>
+> Note: This repository is currently private.
 
 ---
 
-##  GitHub Statistics
+## 🏥 2. Smart-Care-Hub-app
+
+**Healthcare Management Application**
+
+An intelligent healthcare hub for managing appointments, health records, lab tests and medicines.
+
+**Features:**
+- Appointment management
+- Health records
+- Lab test information
+- Medicine information
+
+**Technology:** JavaScript
+
+<a href="https://github.com/rohitkumaryadav157-max/Smart-Care-Hub-app">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github" />
+</a>
+
+---
+
+## 📋 3. Task-Management-Software
+
+**Task Management Application**
+
+A project focused on organizing tasks and improving productivity through task management.
+
+**Technology:** JavaScript
+
+<a href="https://github.com/rohitkumaryadav157-max/Task-Management-Software">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github" />
+</a>
+
+---
+
+## 🌐 4. MERN Social App
+
+**Full Stack Social Media Application**
+
+A social media web application built using the MERN stack.
+
+**Features:**
+- User authentication
+- Create and manage posts
+- Upload images
+- Like posts
+- Social interactions
+
+**Technology:** MongoDB, Express.js, React.js, Node.js
+
+<a href="https://github.com/rohitkumaryadav157-max/mern-social-app">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github" />
+</a>
+
+---
+
+## 💼 5. CRM
+
+**Customer Relationship Management**
+
+A CRM project focused on customer relationship and business management.
+
+**Technology:** JavaScript
+
+<a href="https://github.com/rohitkumaryadav157-max/CRM">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github" />
+</a>
+
+---
+
+## 🏗️ 6. Build-Hatke
+
+**Role-Based Web Application**
+
+A role-based web application designed to simplify application workflows and user management.
+
+**Technology:** JavaScript
+
+<a href="https://github.com/rohitkumaryadav157-max/Build-Hatke">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github" />
+</a>
+
+---
+
+## 🏥 7. Health Nexus
+
+**Healthcare Web Application**
+
+A healthcare application developed as a full-stack project during my development training.
+
+**Technology:** MERN Stack
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -91,7 +190,7 @@ A healthcare web application developed as a full-stack project.
 
 ---
 
-## Contribution Activity
+## 📈 Contribution Activity
 
 <div align="center">
 
@@ -101,7 +200,7 @@ A healthcare web application developed as a full-stack project.
 
 ---
 
-##  Connect With Me
+## 🤝 Connect With Me
 
 <div align="center">
 
@@ -117,14 +216,18 @@ A healthcare web application developed as a full-stack project.
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
+<a href="https://rohitportfolio74808.netlify.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit_Website-blue?style=for-the-badge&logo=google-chrome" />
+</a>
+
 </div>
 
 ---
 
 <div align="center">
 
-### Thanks for visiting my profile!
+### ⭐ Thanks for visiting my GitHub profile!
 
-
+**Keep Learning | Keep Building | Keep Growing 🚀**
 
 </div>
